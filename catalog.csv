@@ -1,0 +1,16 @@
+Name,URL,Description,Skills,Test Type,Duration,Remote Testing,Language
+Java Developer Assessment,https://www.shl.com/solutions/products/product-catalog/,Measures Java programming skills including OOP collections exception handling multithreading and problem solving.,"Java,OOP,Collections,Multithreading",Technical,45 mins,Yes,English
+Python Developer Assessment,https://www.shl.com/solutions/products/product-catalog/,Evaluates Python programming data structures algorithms and debugging skills.,"Python,Algorithms,Data Structures",Technical,45 mins,Yes,English
+JavaScript Assessment,https://www.shl.com/solutions/products/product-catalog/,Tests JavaScript ES6 DOM asynchronous programming and web development knowledge.,"JavaScript,ES6,DOM",Technical,40 mins,Yes,English
+SQL Assessment,https://www.shl.com/solutions/products/product-catalog/,Measures SQL query writing joins database design and optimization skills.,"SQL,Database,Queries",Technical,30 mins,Yes,English
+C++ Assessment,https://www.shl.com/solutions/products/product-catalog/,Assesses C++ programming OOP STL pointers and memory management.,"C++,STL,OOP",Technical,45 mins,Yes,English
+Data Analyst Assessment,https://www.shl.com/solutions/products/product-catalog/,Evaluates Excel SQL analytical thinking and data interpretation.,"Excel,SQL,Analytics",Technical,60 mins,Yes,English
+Business Analyst Assessment,https://www.shl.com/solutions/products/product-catalog/,Measures business analysis requirements gathering documentation and communication.,"Business Analysis,Communication",Job Focused,60 mins,Yes,English
+Software Developer Assessment,https://www.shl.com/solutions/products/product-catalog/,Assesses coding debugging algorithms and software engineering fundamentals.,"Programming,Algorithms,Debugging",Technical,60 mins,Yes,English
+Problem Solving Assessment,https://www.shl.com/solutions/products/product-catalog/,Measures logical reasoning numerical reasoning and analytical thinking.,"Logical Reasoning,Numerical Reasoning",Cognitive,35 mins,Yes,English
+Leadership Assessment,https://www.shl.com/solutions/products/product-catalog/,Evaluates leadership decision making teamwork and people management skills.,"Leadership,Decision Making",Behavioral,40 mins,Yes,English
+Personality Assessment,https://www.shl.com/solutions/products/product-catalog/,Measures workplace personality traits and behavioral preferences.,"Personality,Behavior",Personality,30 mins,Yes,English
+Situational Judgement Test,https://www.shl.com/solutions/products/product-catalog/,Evaluates workplace judgement decision making and professional behaviour.,"Decision Making,Judgement",Behavioral,35 mins,Yes,English
+Numerical Reasoning Test,https://www.shl.com/solutions/products/product-catalog/,Assesses numerical data interpretation and quantitative reasoning skills.,"Numerical Reasoning",Cognitive,25 mins,Yes,English
+Verbal Reasoning Test,https://www.shl.com/solutions/products/product-catalog/,Measures reading comprehension and verbal reasoning abilities.,"Verbal Reasoning",Cognitive,25 mins,Yes,English
+Coding Assessment,https://www.shl.com/solutions/products/product-catalog/,Tests coding ability through real programming problems.,"Coding,Programming",Technical,60 mins,Yes,English
